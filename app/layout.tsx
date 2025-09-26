@@ -1,16 +1,15 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Libre_Franklin } from "next/font/google";
 import "./globals.css";
+import Navbar from "../src/components/Navbar";
+import Profile from "../src/components/Profile";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const libre_franklin = Libre_Franklin({
   subsets: ["latin"],
+  variable: "--font-libre-franklin",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -24,10 +23,20 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
+      <body className="bg-gray-900 text-white">
+        <div className="flex min-h-screen">
+          <aside className="w-1/4  p-4 flex flex-col justify-center items-center">
+            <Profile />
+          </aside>
+
+          <main className="flex-1 p-6 flex flex-col justify-center">
+            {children}
+          </main>
+
+          <nav className="w-1/9  p-4 flex flex-col justify-center items-center">
+            <Navbar />
+          </nav>
+        </div>
       </body>
     </html>
   );
