@@ -7,7 +7,7 @@ import Image from "next/image";
 import { useState } from "react";
 
 
-export default function projects() {
+export default function Projects() {
     const images = [corouselImg, corouselImg2, corouselImg3];
     const [current, setCurrent] = useState(0);
 
@@ -29,7 +29,10 @@ export default function projects() {
             </h1>
 
             <h2 className="text-2xl self-start ml-6 mt-5">Manage Task App - fullstack web development</h2>
-            <h2 className="text-2xl self-start ml-6 mt-3 text-gray-500 ">Here's my latest project built with Next.js and Laravel, using TailwindCSS on the front-end. Watch the video to see the responsive landing page in action!</h2>
+            <h2 className="text-2xl self-start ml-6 mt-3 text-gray-500 ">
+                Here&apos;s my latest project built with Next.js and Laravel, using TailwindCSS on the front-end. Watch the video to see the responsive landing page in action!
+            </h2>
+
             <div className="relative w-full max-w-lg mx-auto mt-10">
                 <div className="overflow-hidden rounded-2xl">
                     <Image
@@ -43,7 +46,7 @@ export default function projects() {
                         <Image
                             src={play}
                             alt="Overlay"
-                            width={200} 
+                            width={200}
                             height={200}
                         />
                     </div>
